@@ -1,0 +1,6 @@
+{
+  "name": "GRE 25-Group AI Vocab Coach",
+  "description": "An interactive full-stack study assistant covering all 25 GRE vocabulary groups. Features local persistence, flashcards, adaptive quiz, print guide, and AI-powered custom mnemonics, contextual sentence labs, and verbal practice feedback from Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
